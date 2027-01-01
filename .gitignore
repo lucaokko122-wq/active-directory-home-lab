@@ -1,0 +1,35 @@
+# Keep raw lab evidence local
+private/
+exports/
+screenshots/
+*.evtx
+*.etl
+*.reg
+*.xml
+*.html
+*.htm
+*.csv
+*.log
+
+# VM disks, settings and snapshots
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.vbox*
+*.ova
+*.ovf
+*.sav
+*.iso
+
+# Local credentials and keys
+.env*
+*.pfx
+*.p12
+*.pem
+*.key
+*.kdbx
+
+# Desktop metadata
+Thumbs.db
+.DS_Store
